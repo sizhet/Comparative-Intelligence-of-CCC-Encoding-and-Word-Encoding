@@ -18,6 +18,16 @@ MUST, MUST NOT, SHOULD and MAY express requirements of this candidate profile. T
 
 ![Fig-003-LLM-Distributed-Transformation-and-Caller-Intelligence.png](../figures/Fig-003-LLM-Distributed-Transformation-and-Caller-Intelligence.png)
 
+---
+
+![Fig-007-Encoding-Node-Link-Multi-Plane-Architecture.png](../figures/Fig-007-Encoding-Node-Link-Multi-Plane-Architecture.png)
+
+---
+
+![Fig-010-Functional-Division-of-Encoding-Node-Link-and-Caller.png](../figures/Fig-010-Functional-Division-of-Encoding-Node-Link-and-Caller.png)
+
+---
+
 ## 2. Architectural invariants
 
 - **Context binding:** a result MUST be interpreted against the actual task context and snapshot.

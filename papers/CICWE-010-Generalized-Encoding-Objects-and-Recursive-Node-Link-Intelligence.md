@@ -16,6 +16,8 @@ This paper extends the Encoding–Node–Link architecture of CICWE beyond eleme
 
 **Keywords:** Generalized Encoding Object; Recursive Node–Link Intelligence; CCC Encoding; UTN; Differential Tree; Multi-Plane Intelligence; Space Holder First; Method Learning; CDE.
 
+![Fig-009-Generalized-Encoding-Objects-and-Recursive-Node-Link-Roles.png](../figures/Fig-009-Generalized-Encoding-Objects-and-Recursive-Node-Link-Roles.png)
+
 ## 1. Introduction
 
 [CICWE-001](CICWE-001-Introduction-and-Research-Framework.md) establishes the representation, structure, development, and organization levels of comparative intelligence. [CICWE-005](CICWE-005-CCC-Encoding-and-Per-Node-Intelligence.md) and [CICWE-007](CICWE-007-Native-Link-Intelligence-and-Metric-Alignment.md) distinguish native node and link intelligence from their Euclidean interfaces. [CICWE-008](CICWE-008-Encoding-Node-Link-Multi-Plane-Intelligence.md) integrates these resources into complementary computational planes. [CICWE-009](CICWE-009-Space-Holder-First-and-In-Situ-Intelligence-Co-Growth.md) investigates their asynchronous development.

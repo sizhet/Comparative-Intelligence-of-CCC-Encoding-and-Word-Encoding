@@ -18,7 +18,15 @@ The keywords MUST, MUST NOT, SHOULD and MAY describe requirements of this candid
 
 ![Fig-001-CICWE-Research-Framework-and-Core-Principles.png](../figures/Fig-001-CICWE-Research-Framework-and-Core-Principles.png)
 
+---
+
 ![Fig-002-Shared-Euclidean-Space-and-Distinct-Intelligence-Origins.png](../figures/Fig-002-Shared-Euclidean-Space-and-Distinct-Intelligence-Origins.png)
+
+---
+
+![Fig-009-Generalized-Encoding-Objects-and-Recursive-Node-Link-Roles.png](../figures/Fig-009-Generalized-Encoding-Objects-and-Recursive-Node-Link-Roles.png)
+
+---
 
 ## 2. Architectural invariants
 

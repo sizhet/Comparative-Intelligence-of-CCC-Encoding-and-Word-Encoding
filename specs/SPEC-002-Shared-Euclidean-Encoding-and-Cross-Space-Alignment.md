@@ -20,6 +20,11 @@ A shared numerical interface enables common retrieval and numerical operations. 
 
 ![Fig-006-Native-Link-Intelligence-and-Metric-Alignment.png](../figures/Fig-006-Native-Link-Intelligence-and-Metric-Alignment.png)
 
+---
+
+![Fig-011-Residual-Driven-Functional-Redistribution-and-Distillation.png](../figures/Fig-011-Residual-Driven-Functional-Redistribution-and-Distillation.png)
+
+---
 
 ## 2. Architectural invariants
 

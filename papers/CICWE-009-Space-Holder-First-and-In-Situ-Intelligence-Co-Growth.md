@@ -18,6 +18,8 @@ The proposed framework distinguishes structural existence from operational quali
 
 **Keywords:** Space Holder First; In-Situ Co-Growth; CCC Encoding; Differential Tree; Native Link Intelligence; Metric Alignment; Encoding Residual; CDE; Method Learning; Explicit Residual.
 
+![Fig-008-Space-Holder-First-and-In-Situ-Co-Growth.png](../figures/Fig-008-Space-Holder-First-and-In-Situ-Co-Growth.png)
+
 ## 1. Introduction
 
 [CICWE-001](CICWE-001-Introduction-and-Research-Framework.md) distinguishes representation, structure, development, and organization as four levels of comparative intelligence. [CICWE-008](CICWE-008-Encoding-Node-Link-Multi-Plane-Intelligence.md) integrates Encoding, Node, and Link Intelligence into complementary computational planes. The present paper asks how such a system can come into existence and develop without presupposing the complete architecture that it is intended to learn.

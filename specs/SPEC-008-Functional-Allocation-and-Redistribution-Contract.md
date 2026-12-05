@@ -18,7 +18,23 @@ MUST, MUST NOT, SHOULD and MAY express requirements of this candidate profile. I
 
 ![Fig-001-CICWE-Research-Framework-and-Core-Principles.png](../figures/Fig-001-CICWE-Research-Framework-and-Core-Principles.png)
 
+---
+
 ![Fig-004-Sequence-Folding-Function-and-Structural-Transfer.png](../figures/Fig-004-Sequence-Folding-Function-and-Structural-Transfer.png)
+
+---
+
+![Fig-010-Functional-Division-of-Encoding-Node-Link-and-Caller.png](../figures/Fig-010-Functional-Division-of-Encoding-Node-Link-and-Caller.png)
+
+---
+
+![Fig-011-Residual-Driven-Functional-Redistribution-and-Distillation.png](../figures/Fig-011-Residual-Driven-Functional-Redistribution-and-Distillation.png)
+
+---
+
+![Fig-012-Intelligence-Organization-Method-Learning-and-Hybrid-Ecology.png](../figures/Fig-012-Intelligence-Organization-Method-Learning-and-Hybrid-Ecology.png)
+
+---
 
 ## 2. Architectural invariants
 

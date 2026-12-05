@@ -18,6 +18,17 @@ The preceding CICWE papers distinguish shared Euclidean representation from the 
 
 ![Fig-003-LLM-Distributed-Transformation-and-Caller-Intelligence.png](../figures/Fig-003-LLM-Distributed-Transformation-and-Caller-Intelligence.png)
 
+---
+
+![Fig-007-Encoding-Node-Link-Multi-Plane-Architecture.png](../figures/Fig-007-Encoding-Node-Link-Multi-Plane-Architecture.png)
+
+
+---
+
+![Fig-010-Functional-Division-of-Encoding-Node-Link-and-Caller.png](../figures/Fig-010-Functional-Division-of-Encoding-Node-Link-and-Caller.png)
+
+---
+
 ## 1. Introduction
 
 [CICWE-001](CICWE-001-Introduction-and-Research-Framework.md) establishes representation, structure, development, and organization as complementary research levels. [CICWE-008](CICWE-008-Encoding-Node-Link-Multi-Plane-Intelligence.md) integrates the computational planes, while [CICWE-011](CICWE-011-Nonuniform-Maturation-and-Residual-Driven-Structural-Evolution.md) investigates selective development under unequal maturity. The present paper asks how the available intelligence should be used and how its division of labor should evolve.

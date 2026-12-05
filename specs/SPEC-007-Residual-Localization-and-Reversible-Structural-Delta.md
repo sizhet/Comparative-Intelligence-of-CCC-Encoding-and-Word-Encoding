@@ -14,6 +14,14 @@ This specification operationalizes residual-driven development in [CICWE-011](..
 
 MUST, MUST NOT, SHOULD and MAY express requirements of this candidate profile. This is an integration interface for Constrained Delta Evolution (CDE), not a replacement for canonical CDE, CCC, UTN or Subject-SOS definitions. The MVP assumes a local, serial, versioned registry and deterministic test fixtures. Distributed transactions and autonomous causal discovery remain open.
 
+![Fig-008-Space-Holder-First-and-In-Situ-Co-Growth.png](../figures/Fig-008-Space-Holder-First-and-In-Situ-Co-Growth.png)
+
+---
+
+![Fig-011-Residual-Driven-Functional-Redistribution-and-Distillation.png](../figures/Fig-011-Residual-Driven-Functional-Redistribution-and-Distillation.png)
+
+---
+
 ## 2. Architectural invariants
 
 - **Observation before attribution:** a residual MUST NOT establish its own causal explanation.

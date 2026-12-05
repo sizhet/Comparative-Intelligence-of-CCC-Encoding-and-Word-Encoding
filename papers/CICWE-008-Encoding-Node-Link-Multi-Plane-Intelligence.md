@@ -16,6 +16,8 @@ CICWE investigates the distinct intelligence accessible through CCC encoding and
 
 **Keywords:** CCC Encoding; Multi-Plane Intelligence; Node Intelligence; Link Intelligence; Differential Tree; Metric Alignment; Two-Ways CCC; Cross-Plane Residual; Space Holder First; Method Learning; CDE.
 
+![Fig-007-Encoding-Node-Link-Multi-Plane-Architecture.png](../figures/Fig-007-Encoding-Node-Link-Multi-Plane-Architecture.png)
+
 ## 1. Introduction
 
 A vector representation makes many numerical operations inexpensive and reusable. It does not necessarily expose the evidence, definitions, and task-dependent relationships underlying those operations. Conversely, explicit native computation can preserve distinctions that are difficult to recover from coordinates, but exhaustive invocation of native structures can be costly. The relevant engineering question is therefore not which representation should replace the other, but how their computational capabilities can cooperate.

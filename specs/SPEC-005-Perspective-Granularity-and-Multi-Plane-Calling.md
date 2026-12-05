@@ -16,6 +16,16 @@ The objective is not to construct a universal pipeline, but to make alternative 
 
 ![Fig-003-LLM-Distributed-Transformation-and-Caller-Intelligence.png](../figures/Fig-003-LLM-Distributed-Transformation-and-Caller-Intelligence.png)
 
+---
+
+![Fig-007-Encoding-Node-Link-Multi-Plane-Architecture.png](../figures/Fig-007-Encoding-Node-Link-Multi-Plane-Architecture.png)
+
+---
+
+![Fig-009-Generalized-Encoding-Objects-and-Recursive-Node-Link-Roles.png](../figures/Fig-009-Generalized-Encoding-Objects-and-Recursive-Node-Link-Roles.png)
+
+---
+
 ## 2. Architectural invariants
 
 - **Task primacy:** the task contract MUST determine required semantics, evidence, coverage and permissible approximation.

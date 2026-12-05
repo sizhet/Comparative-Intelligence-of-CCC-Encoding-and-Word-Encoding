@@ -16,6 +16,14 @@ This paper investigates nonuniform maturation as a developmental principle of En
 
 **Keywords:** Nonuniform Maturation; Residual-Driven Structural Evolution; CCC Encoding; Differential Tree; Native Link Intelligence; Space Holder First; CDE; Method Learning; Explicit Residual.
 
+![Fig-008-Space-Holder-First-and-In-Situ-Co-Growth.png](../figures/Fig-008-Space-Holder-First-and-In-Situ-Co-Growth.png)
+
+---
+
+![Fig-011-Residual-Driven-Functional-Redistribution-and-Distillation.png](../figures/Fig-011-Residual-Driven-Functional-Redistribution-and-Distillation.png)
+
+---
+
 ## 1. Introduction
 
 [CICWE-001](CICWE-001-Introduction-and-Research-Framework.md) distinguishes representation, structure, development, and organization. [CICWE-008](CICWE-008-Encoding-Node-Link-Multi-Plane-Intelligence.md) proposes complementary computational planes. [CICWE-009](CICWE-009-Space-Holder-First-and-In-Situ-Intelligence-Co-Growth.md) establishes provisional structural commitments and asynchronous co-growth, while [CICWE-010](CICWE-010-Generalized-Encoding-Objects-and-Recursive-Node-Link-Intelligence.md) extends these principles to recursively organized objects and methods.

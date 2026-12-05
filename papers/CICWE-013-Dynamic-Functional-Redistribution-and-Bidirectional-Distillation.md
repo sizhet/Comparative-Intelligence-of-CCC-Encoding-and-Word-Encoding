@@ -18,6 +18,12 @@ This paper investigates dynamic functional redistribution among Encoding, Node, 
 
 ![Fig-004-Sequence-Folding-Function-and-Structural-Transfer.png](../figures/Fig-004-Sequence-Folding-Function-and-Structural-Transfer.png)
 
+---
+
+![Fig-011-Residual-Driven-Functional-Redistribution-and-Distillation.png](../figures/Fig-011-Residual-Driven-Functional-Redistribution-and-Distillation.png)
+
+---
+
 ## 1. Introduction
 
 [CICWE-012](CICWE-012-Functional-Division-of-Encoding-Node-Link-and-Caller-Intelligence.md) distinguishes four complementary loci of intelligence and separates execution delegation from evidential authority. The present paper investigates how the division of labor changes over time. A repeatedly successful native comparison may become a cheap encoded predictor. A learned model may discover a candidate distinction that has not yet been explicitly represented in a node. A recurrent calling path may become a reusable method. These developments need not occur in the same direction or at the same granularity.

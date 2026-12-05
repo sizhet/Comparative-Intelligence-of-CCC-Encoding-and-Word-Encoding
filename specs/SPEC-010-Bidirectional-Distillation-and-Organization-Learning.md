@@ -22,6 +22,16 @@ MUST, MUST NOT, SHOULD and MAY express requirements of this candidate profile. T
 
 ![Fig-004-Sequence-Folding-Function-and-Structural-Transfer.png](../figures/Fig-004-Sequence-Folding-Function-and-Structural-Transfer.png)
 
+---
+
+![Fig-011-Residual-Driven-Functional-Redistribution-and-Distillation.png](../figures/Fig-011-Residual-Driven-Functional-Redistribution-and-Distillation.png)
+
+---
+
+![Fig-012-Intelligence-Organization-Method-Learning-and-Hybrid-Ecology.png](../figures/Fig-012-Intelligence-Organization-Method-Learning-and-Hybrid-Ecology.png)
+
+---
+
 ## 2. Architectural invariants
 
 - **Typed transfer:** the transferred capability MUST have declared semantics, scope and direction.

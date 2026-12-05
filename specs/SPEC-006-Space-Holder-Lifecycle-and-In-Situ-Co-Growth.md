@@ -18,6 +18,11 @@ MUST, MUST NOT, SHOULD and MAY express requirements of this candidate profile. T
 
 ![Fig-005-Per-Node-Intelligence-and-Hierarchical-Differential-Trees.png](../figures/Fig-005-Per-Node-Intelligence-and-Hierarchical-Differential-Trees.png)
 
+---
+
+![Fig-008-Space-Holder-First-and-In-Situ-Co-Growth.png](../figures/Fig-008-Space-Holder-First-and-In-Situ-Co-Growth.png)
+
+
 ## 2. Architectural invariants
 
 - **Space Holder First:** provisional structural registration MAY precede mature knowledge, geometry or methods.
