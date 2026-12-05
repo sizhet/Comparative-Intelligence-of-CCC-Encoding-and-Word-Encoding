@@ -1,0 +1,18 @@
+Comparative Intelligence of CCC Encoding and Word Encoding (CICWE)
+From Shared Euclidean Representations to In-Situ Growing Node, Link, and Functionally Distributed Intelligence
+
+Sizhe Tan & GPT-Obot | v0.1.0 | Apache-2.0
+
+Shared Euclidean representations do not imply identical intelligence. CICWE investigates how word encoding and CCC-derived encoding can support common localization and approximation functions while accessing differently organized intelligence. In language models, intelligence is distributed across learned representations, contextual transformations and downstream interpretation. In CCC-oriented systems, native distinctions, metric alignments, directional relations, evidence and callable methods can remain explicitly addressable. CCC, concepts and words are representative encoding objects rather than limits on the framework.
+
+The research proposes four connected levels: representation, structure, development and organization. Its principal directions include Per-Node Intelligence, hierarchical differential trees, Native Link Intelligence, complementary Encoding–Node–Link planes, Generalized Encoding Objects, Space Holder First and asynchronous in-situ co-growth. Residual localization and reversible structural deltas provide candidate mechanisms for managing nonuniform maturation.
+
+A central hypothesis is that Encoding, Node, Link and Caller Intelligence can dynamically share and redistribute functions while preserving semantic obligations and evidential authority. Bidirectional distillation connects native structural knowledge with learned representations: native evidence can supervise encoding approximations, while learned representations can propose new distinctions and methods for independent qualification.
+
+CICWE extends Method Learning from computational methods and calling methods to Intelligence Organization Method Learning (IOML): learning how intelligence capabilities should be organized, allocated, shared and evolved. Professional Brain Units and growing hybrid intelligence ecologies are candidate settings for investigating this direction.
+
+The initial specification-first research collection comprises 14 papers, 10 specifications, 10 synthetic executable examples, 8 extensions and 8 research documents, with a twelve-figure architecture series planned for publication. Analytical arguments and synthetic experiments expose limitations of geometry-only decisions, incomplete retrieval and organizational transfer under workload shift. They do not establish general performance superiority, biological equivalence or an independently validated integrated runtime.
+
+We invite independent researchers and engineers to participate in Collective Learning through reproducible experiments, competitive baselines, counterexamples, localized implementations and research Relay Pieces. Negative results and explicit unresolved questions are valuable contributions. The long-term objective is to investigate how intelligence can learn not only representations and methods, but also its own organization and development.
+
+Keywords: Structural Intelligence; CCC Encoding; Word Encoding; Euclidean Representation; Per-Node Intelligence; Native Link Intelligence; Space Holder First; Functional Redistribution; Bidirectional Distillation; Method Learning; Intelligence Organization Method Learning; Hybrid Intelligence; Collective Learning.
