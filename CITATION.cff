@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this research framework, its specifications, examples, or derived methods, please cite this work."
+title: "Comparative Intelligence of CCC Encoding and Word Encoding (CICWE): From Shared Euclidean Representations to In-Situ Growing Node, Link, and Functionally Distributed Intelligence"
+type: dataset
+authors:
+  - family-names: Tan
+    given-names: Sizhe
+  - name: GPT-Obot
+version: "0.1.0"
+# Research version dated 2026-12-04. Add date-released after publication.
+# Add the verified DOI and repository-code URL after publication.
+license: Apache-2.0
+abstract: >-
+  CICWE is a specification-first research program comparing CCC encoding and
+  word encoding as numerical representation interfaces with potentially distinct
+  origins, organization, and operational semantics of intelligence. It explores
+  per-node intelligence, hierarchical differential trees, native link intelligence,
+  metric alignment, multi-plane calling, generalized encoding objects, and
+  Space Holder First with nonuniform in-situ co-growth. It further investigates
+  dynamic functional allocation among Encoding, Node, Link, and Caller intelligence,
+  residual-driven structural evolution, bidirectional distillation, and Intelligence
+  Organization Method Learning (IOML) within growing hybrid intelligence ecologies.
+  The research collection includes candidate specifications, bottom-up synthetic
+  experiments, structural claims, testable hypotheses, competitive baselines,
+  falsification protocols, and open research residuals for Collective Learning.
+  Analytical and synthetic evidence is available; integrated runtime implementation
+  and empirical comparative advantages remain to be established.
+keywords:
+  - Structural Intelligence
+  - CCC Encoding
+  - Word Encoding
+  - Euclidean Representation
+  - Generalized Encoding Objects
+  - Per-Node Intelligence
+  - Hierarchical Differential Trees
+  - Native Link Intelligence
+  - Metric Alignment
+  - Caller Intelligence
+  - Space Holder First
+  - In-Situ Co-Growth
+  - Functional Redistribution
+  - Bidirectional Distillation
+  - Intelligence Organization Method Learning
+  - Hybrid Intelligence Ecology
+  - Collective Learning
