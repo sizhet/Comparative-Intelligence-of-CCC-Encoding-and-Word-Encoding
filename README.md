@@ -258,4 +258,11 @@ A DOI and release URL should be added only after publication and verification. T
 
 ---
 
+## 📚 DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
+---
+
 **From learning representations, to learning methods, to learning how intelligence organizes itself.**
