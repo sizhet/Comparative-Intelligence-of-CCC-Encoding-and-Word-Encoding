@@ -7,9 +7,9 @@ authors:
     given-names: Sizhe
   - name: GPT-Obot
 version: "0.1.0"
-# Research version dated 2026-12-04. Add date-released after publication.
 # Add the verified DOI and repository-code URL after publication.
 license: Apache-2.0
+date-released: '2026-12-05'
 abstract: >-
   CICWE is a specification-first research program comparing CCC encoding and
   word encoding as numerical representation interfaces with potentially distinct
