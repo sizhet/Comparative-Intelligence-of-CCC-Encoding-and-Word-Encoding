@@ -109,7 +109,7 @@ $$S_t=(E_t,N_t,L_t,O_t,\pi_t),$$
 
 consistent with CICWE-008. Here $O_t$ denotes organizational structures and $\pi_t$ the calling and allocation policy. A task or observation may produce a candidate delta affecting any subset of these components.
 
-$$S' = \operatorname{Stage}(S_t,\Delta_t),\qquad S_{t+1}=\operatorname{AcceptOrRetain}(S_t,S';\mathcal V_t).$$
+$$S' = \mathrm{Stage}(S_t,\Delta_t),\qquad S_{t+1}=\mathrm{AcceptOrRetain}(S_t,S';\mathcal V_t).$$
 
 The validation contract $\mathcal V_t$ includes relevant invariants, evidence, authorization, regression checks, and resource constraints. Branching, deferral, and rollback are legitimate outcomes. Co-growth means coordinated development through declared dependencies, not simultaneous mutation of all planes.
 

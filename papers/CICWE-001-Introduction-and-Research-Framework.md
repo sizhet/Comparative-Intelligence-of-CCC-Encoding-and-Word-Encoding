@@ -138,7 +138,7 @@ $$S_t=(E_t,N_t,L_t),$$
 
 where $E_t$ denotes encoding state, $N_t$ node structures, and $L_t$ link structures. Practice generates observations, task outcomes, and residuals that may motivate a candidate update:
 
-$$S_{t+1}=\operatorname{AcceptOrRetain}(S_t,\Delta S_t;\mathcal{V}_t).$$
+$$S_{t+1}=\mathrm{AcceptOrRetain}(S_t,\Delta S_t;\mathcal{V}_t).$$
 
 Here $\mathcal{V}_t$ denotes declared validation criteria. The update may affect one component or several. Acceptance is conditional; retention, rollback, branching, or deferral may be preferable.
 

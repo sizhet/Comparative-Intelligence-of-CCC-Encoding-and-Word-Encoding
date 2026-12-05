@@ -32,7 +32,7 @@ $$d_E(u,w)=\|z_u-z_w\|_2.$$
 
 A native CCC relationship may instead expose a collection of metric-indexed comparisons, qualified predicates, or directional evaluations. The notation below is a candidate interface for CICWE, not a replacement for existing CCC definitions:
 
-$$R_{u,w}^{p,v}(q)=\operatorname{Evaluate}(u,w,p,q,v).$$
+$$R_{u,w}^{p,v}(q)=\mathrm{Evaluate}(u,w,p,q,v).$$
 
 Here $p$ denotes a perspective, $q$ a task contract, and $v$ the relevant version context. The result may contain multiple values, uncertainty, evidence references, coverage, and unresolved conditions.
 

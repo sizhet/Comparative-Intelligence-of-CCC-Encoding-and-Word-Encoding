@@ -64,7 +64,7 @@ For one attention head, a simplified computation is
 
 $$Q=HW_Q,\quad K=HW_K,\quad V=HW_V,$$
 
-$$A=\operatorname{softmax}(QK^\top/\sqrt{d_k}+M),\qquad O=AV.$$
+$$A=\mathrm{softmax}(QK^\top/\sqrt{d_k}+M),\qquad O=AV.$$
 
 Here $M$ denotes the applicable attention mask. In a causal decoder, future positions are masked. Multiple heads can use distinct learned projections, and their outputs are combined through an output projection.
 
@@ -82,9 +82,9 @@ Actual implementations may use gated activations, mixtures of experts, or other 
 
 A schematic pre-normalization block can be written as
 
-$$U=H+\operatorname{Attention}(\operatorname{Norm}(H)),$$
+$$U=H+\mathrm{Attention}(\mathrm{Norm}(H)),$$
 
-$$H'=U+F(\operatorname{Norm}(U)).$$
+$$H'=U+F(\mathrm{Norm}(U)).$$
 
 Residual pathways permit successive transformations to contribute to a shared state. They do not guarantee preservation of every distinction or provide an automatically interpretable evidence ledger. The residual stream in Transformer terminology is also not the same as a CICWE Encoding Residual or an explicit SI research residual.
 
