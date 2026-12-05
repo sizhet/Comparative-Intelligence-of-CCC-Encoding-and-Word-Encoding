@@ -14,6 +14,8 @@ A shared Euclidean representation enables economical comparison and discovery, b
 
 **Keywords:** CCC Encoding; Native Link Intelligence; Metric Alignment; Differential Tree; Perspective; UTN; Two-Ways CCC; Encoding Residual; Space Holder; CDE; Method Learning.
 
+![Fig-006-Native-Link-Intelligence-and-Metric-Alignment.png](../figures/Fig-006-Native-Link-Intelligence-and-Metric-Alignment.png)
+
 ## 1. Introduction
 
 A coordinate answers certain questions efficiently. It can support neighborhood retrieval, approximate ranking, clustering, and other geometric operations. A coordinate does not, by itself, specify why two objects are comparable, which distinctions matter to a task, or whether the comparison remains valid after either object changes.

@@ -16,6 +16,8 @@ CCC encoding and learned word encoding can both expose objects through Euclidean
 
 **Keywords:** CCC Encoding; Word Encoding; Euclidean Representation; Encoding Residual; Perspective; Native Intelligence; Evidence Drilldown; Node Intelligence; Link Intelligence; Method Learning.
 
+![Fig-002-Shared-Euclidean-Space-and-Distinct-Intelligence-Origins.png](../figures/Fig-002-Shared-Euclidean-Space-and-Distinct-Intelligence-Origins.png)
+
 ## 1. Introduction
 
 A learned word vector and a CCC-derived vector may both be represented by an element of a finite-dimensional Euclidean space. A downstream nearest-neighbor procedure may consume either without knowing its origin. This is a significant engineering opportunity: different forms of intelligence can share a numerical interface and reuse computational methods.

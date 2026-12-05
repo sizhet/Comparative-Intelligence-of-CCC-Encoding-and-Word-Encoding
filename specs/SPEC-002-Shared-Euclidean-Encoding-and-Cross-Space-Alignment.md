@@ -14,6 +14,13 @@ This specification defines a candidate interoperability profile for Euclidean re
 
 A shared numerical interface enables common retrieval and numerical operations. It does not establish shared semantic, evidential, operational or developmental intelligence. The profile therefore separates coordinate-space compatibility, cross-space mapping, native metric calibration and task qualification. MUST, MUST NOT, SHOULD and MAY express candidate normative requirements, not claims about existing CCC or LLM implementations. This specification does not redefine UTN, CCC, Subject-SOS or the internal architecture of an LLM.
 
+![Fig-002-Shared-Euclidean-Space-and-Distinct-Intelligence-Origins.png](../figures/Fig-002-Shared-Euclidean-Space-and-Distinct-Intelligence-Origins.png)
+
+---
+
+![Fig-006-Native-Link-Intelligence-and-Metric-Alignment.png](../figures/Fig-006-Native-Link-Intelligence-and-Metric-Alignment.png)
+
+
 ## 2. Architectural invariants
 
 1. Object identity MUST remain independent of coordinates and mapping results.

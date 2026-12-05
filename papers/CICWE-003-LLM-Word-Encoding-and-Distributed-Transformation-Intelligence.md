@@ -16,6 +16,10 @@ The intelligence accessible through a large language model (LLM) cannot be attri
 
 **Keywords:** Word Encoding; Transformer; Distributed Transformation Intelligence; Attention; Residual Stream; Node Intelligence; Link Intelligence; Functional Distribution; Language Scaling; Method Learning.
 
+![Fig-002-Shared-Euclidean-Space-and-Distinct-Intelligence-Origins.png](../figures/Fig-002-Shared-Euclidean-Space-and-Distinct-Intelligence-Origins.png)
+
+![Fig-003-LLM-Distributed-Transformation-and-Caller-Intelligence.png](../figures/Fig-003-LLM-Distributed-Transformation-and-Caller-Intelligence.png)
+
 ## 1. Introduction
 
 CICWE-001 established four levels of comparative research: representation, structure, development, and organization. CICWE-002 distinguished geometric equivalence from semantic, evidential, operational, and developmental equivalence. The present paper asks where intelligence resides and how it is realized on the learned Word Encoding side of this comparison.

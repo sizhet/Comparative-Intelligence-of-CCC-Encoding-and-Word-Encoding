@@ -14,6 +14,8 @@ CICWE-005 proposes Per-Node Intelligence as a complement to a shared Euclidean e
 
 **Keywords:** CCC Encoding; Per-Node Intelligence; Hierarchical Differential Tree; Subject-SOS; Perspective; UTN; Selective Granularity; Space Holder; CDE; Method Learning.
 
+![Fig-005-Per-Node-Intelligence-and-Hierarchical-Differential-Trees.png](../figures/Fig-005-Per-Node-Intelligence-and-Hierarchical-Differential-Trees.png)
+
 ## 1. Introduction
 
 A Euclidean coordinate can provide economical access to a node without exhausting the intelligence associated with that node. CICWE-002 establishes this distinction at the representation level; CICWE-005 develops it into a candidate native node architecture. The next question is how the intelligence within a node should be organized.

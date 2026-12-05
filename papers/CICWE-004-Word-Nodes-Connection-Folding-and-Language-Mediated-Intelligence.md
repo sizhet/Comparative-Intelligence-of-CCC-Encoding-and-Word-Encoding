@@ -16,6 +16,12 @@ Word Encoding and CCC Encoding can expose compatible numerical interfaces while 
 
 **Keywords:** Word Nodes; Connection Folding; Word Encoding; CCC Encoding; Link Intelligence; Language-Mediated Intelligence; Language Scaling; UTN; Structural Residual; Method Learning.
 
+![Fig-003-LLM-Distributed-Transformation-and-Caller-Intelligence.png](../figures/Fig-003-LLM-Distributed-Transformation-and-Caller-Intelligence.png)
+
+---
+
+![Fig-004-Sequence-Folding-Function-and-Structural-Transfer.png](../figures/Fig-004-Sequence-Folding-Function-and-Structural-Transfer.png)
+
 ## 1. Introduction
 
 [CICWE-001](CICWE-001-Introduction-and-Research-Framework.md) established the representation, structure, development, and organization levels of comparative research. [CICWE-002](CICWE-002-Shared-Euclidean-Representation-and-Distinct-Intelligence.md) distinguished geometric equivalence from semantic, evidential, operational, and developmental equivalence. [CICWE-003](CICWE-003-LLM-Word-Encoding-and-Distributed-Transformation-Intelligence.md) introduced Distributed Transformation Intelligence (DTI) as a descriptive framework for investigating functional distribution in language models.

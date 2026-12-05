@@ -14,6 +14,8 @@ This specification operationalizes the relationship-specific intelligence propos
 
 The specification extends [SPEC-001](SPEC-001-Generalized-Encoding-Object-and-Identity-Model.md), consumes node and branch interfaces from [SPEC-003](SPEC-003-Node-Intelligence-and-Differential-Tree-Interface.md), and interoperates with the geometric interfaces of [SPEC-002](SPEC-002-Shared-Euclidean-Encoding-and-Cross-Space-Alignment.md). MUST, MUST NOT, SHOULD and MAY express requirements of this candidate profile. This profile does not redefine canonical CCC, Two-Ways CCC, UTN or Subject-SOS semantics. Its directional capacity example is an adapter-level illustration, not a complete CCC algorithm.
 
+![Fig-006-Native-Link-Intelligence-and-Metric-Alignment.png](../figures/Fig-006-Native-Link-Intelligence-and-Metric-Alignment.png)
+
 ## 2. Architectural invariants
 
 - **Independent addressability:** relationship identity MUST NOT be inferred from endpoint coordinates or a scalar distance.

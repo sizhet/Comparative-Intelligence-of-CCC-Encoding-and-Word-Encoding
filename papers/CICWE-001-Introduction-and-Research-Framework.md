@@ -20,6 +20,8 @@ The central research question is whether the organization of intelligence itself
 
 **Keywords:** CCC Encoding; Word Encoding; Euclidean Representation; Node Intelligence; Link Intelligence; Differential Tree; Space Holder; In-Situ Growth; Functional Redistribution; Perspective; Method Learning; Structural Intelligence.
 
+![Fig-001-CICWE-Research-Framework-and-Core-Principles.png](../figures/Fig-001-CICWE-Research-Framework-and-Core-Principles.png)
+
 ## 1. Introduction
 
 Modern word encoding demonstrates the computational utility of representing linguistic objects as numerical vectors. Distances, similarities, and learned transformations can support operations that would be difficult to implement directly over symbolic descriptions alone. The MSCWEA research program explores a complementary direction: constructing evidence-linked Euclidean representations from explicitly organized CCC relationships while retaining access to native structural information.

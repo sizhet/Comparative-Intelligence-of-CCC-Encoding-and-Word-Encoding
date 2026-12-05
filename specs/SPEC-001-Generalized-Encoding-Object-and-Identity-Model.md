@@ -16,6 +16,10 @@ A GEO is an identifiable computational subject that can expose native intelligen
 
 The keywords MUST, MUST NOT, SHOULD and MAY describe requirements of this candidate profile, not established properties of existing systems. This document does not redefine UTN (Universal Type and Name), Subject-SOS, CCC or their canonical schemas. An adapter to an existing UTN registry is preferred where available. The wire fields below are proposed CICWE integration fields, not a replacement UTN standard.
 
+![Fig-001-CICWE-Research-Framework-and-Core-Principles.png](../figures/Fig-001-CICWE-Research-Framework-and-Core-Principles.png)
+
+![Fig-002-Shared-Euclidean-Space-and-Distinct-Intelligence-Origins.png](../figures/Fig-002-Shared-Euclidean-Space-and-Distinct-Intelligence-Origins.png)
+
 ## 2. Architectural invariants
 
 - **Identity–Encoding Decoupling:** identity MUST survive changes of coordinates, projection, dimension and representation version.

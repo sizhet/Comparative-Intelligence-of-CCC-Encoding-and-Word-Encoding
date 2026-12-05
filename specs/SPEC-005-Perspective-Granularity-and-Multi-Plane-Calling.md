@@ -14,6 +14,8 @@ This specification defines the coordination interface for task-dependent selecti
 
 The objective is not to construct a universal pipeline, but to make alternative calling paths comparable, inspectable and eventually learnable. MUST, MUST NOT, SHOULD and MAY express requirements of this candidate profile. The profile does not redefine UTN, Subject-SOS, CCC or Two-Ways CCC. A caller is a logical coordinating locus and need not be a fourth peer representation plane or a central processor.
 
+![Fig-003-LLM-Distributed-Transformation-and-Caller-Intelligence.png](../figures/Fig-003-LLM-Distributed-Transformation-and-Caller-Intelligence.png)
+
 ## 2. Architectural invariants
 
 - **Task primacy:** the task contract MUST determine required semantics, evidence, coverage and permissible approximation.

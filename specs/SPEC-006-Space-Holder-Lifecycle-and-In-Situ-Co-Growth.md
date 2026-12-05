@@ -16,6 +16,8 @@ A Space Holder reserves an addressable structural commitment before its contents
 
 MUST, MUST NOT, SHOULD and MAY express requirements of this candidate profile. This profile does not replace canonical UTN, Subject-SOS, CCC, Two-Ways CCC or CDE specifications. The proposed local transaction interface is a minimal integration contract, not a complete CDE engine.
 
+![Fig-005-Per-Node-Intelligence-and-Hierarchical-Differential-Trees.png](../figures/Fig-005-Per-Node-Intelligence-and-Hierarchical-Differential-Trees.png)
+
 ## 2. Architectural invariants
 
 - **Space Holder First:** provisional structural registration MAY precede mature knowledge, geometry or methods.

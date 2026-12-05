@@ -14,6 +14,12 @@ CCC encoding offers a numerical access interface to relationships organized thro
 
 **Keywords:** CCC Encoding; Per-Node Intelligence; Differential Tree; Perspective; UTN; Evidence; Space Holder; In-Situ Growth; Encoding Residual; Method Learning.
 
+![Fig-002-Shared-Euclidean-Space-and-Distinct-Intelligence-Origins.png](../figures/Fig-002-Shared-Euclidean-Space-and-Distinct-Intelligence-Origins.png)
+
+---
+
+![Fig-005-Per-Node-Intelligence-and-Hierarchical-Differential-Trees.png](../figures/Fig-005-Per-Node-Intelligence-and-Hierarchical-Differential-Trees.png)
+
 ## 1. Introduction
 
 CICWE-002 distinguishes shared Euclidean representation from shared intelligence. CICWE-003 and CICWE-004 examine distributed transformations and folded relational capabilities in language models. The complementary question is what intelligence can remain explicitly accessible at an individual CCC-encoded node.

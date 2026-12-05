@@ -14,6 +14,8 @@ This specification operationalizes Per-Node Intelligence (PNI) and hierarchical 
 
 MUST, MUST NOT, SHOULD and MAY express requirements of this candidate profile. The profile does not redefine CCC, UTN or the canonical Subject-SOS role trees. Existing role definitions remain authoritative; a generic refinement tree MUST NOT be substituted for them. A node need not own a processor, model, or private copy of every method. Logical ownership, execution placement and evidential authority are distinct.
 
+![Fig-005-Per-Node-Intelligence-and-Hierarchical-Differential-Trees.png](../figures/Fig-005-Per-Node-Intelligence-and-Hierarchical-Differential-Trees.png)
+
 ## 2. Architectural invariants
 
 - **Identity stability:** a node MUST retain its GEO identity through ordinary refinement and encoding changes.

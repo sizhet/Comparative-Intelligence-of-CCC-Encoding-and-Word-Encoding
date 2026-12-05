@@ -16,6 +16,12 @@ Conventional model distillation transfers predictive behavior through training. 
 
 MUST, MUST NOT, SHOULD and MAY express requirements of this candidate profile. The initial MVP uses local immutable records, serial transactions, explicit scopes and externally supplied validation evidence. This specification does not redefine CCC, UTN, Subject-SOS or neural training algorithms.
 
+![Fig-001-CICWE-Research-Framework-and-Core-Principles.png](../figures/Fig-001-CICWE-Research-Framework-and-Core-Principles.png)
+
+---
+
+![Fig-004-Sequence-Folding-Function-and-Structural-Transfer.png](../figures/Fig-004-Sequence-Folding-Function-and-Structural-Transfer.png)
+
 ## 2. Architectural invariants
 
 - **Typed transfer:** the transferred capability MUST have declared semantics, scope and direction.

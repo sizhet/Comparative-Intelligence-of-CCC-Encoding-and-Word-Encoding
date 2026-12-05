@@ -16,6 +16,8 @@ A caller is not merely a dispatcher. It participates in determining what must be
 
 MUST, MUST NOT, SHOULD and MAY express requirements of this candidate profile. The initial MVP assumes finite declared obligations, immutable revisions, explicit evidence policies and deterministic acceptance. The proposed wire fields are extensions to existing contracts, not a new definition of CCC, UTN or Subject-SOS.
 
+![Fig-003-LLM-Distributed-Transformation-and-Caller-Intelligence.png](../figures/Fig-003-LLM-Distributed-Transformation-and-Caller-Intelligence.png)
+
 ## 2. Architectural invariants
 
 - **Context binding:** a result MUST be interpreted against the actual task context and snapshot.

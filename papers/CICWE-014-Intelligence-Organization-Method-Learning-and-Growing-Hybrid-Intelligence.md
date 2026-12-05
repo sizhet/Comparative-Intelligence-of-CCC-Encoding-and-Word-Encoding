@@ -16,6 +16,8 @@ This concluding paper integrates the representation, structure, development, and
 
 **Keywords:** Intelligence Organization Method Learning; Growing Hybrid Intelligence; CCC Encoding; Word Encoding; Calling Path; CDE; Bidirectional Distillation; Explicit Residual; Collective Learning.
 
+![Fig-001-CICWE-Research-Framework-and-Core-Principles.png](../figures/Fig-001-CICWE-Research-Framework-and-Core-Principles.png)
+
 ## 1. Introduction
 
 [CICWE-001](CICWE-001-Introduction-and-Research-Framework.md) establishes four complementary research levels: representation, structure, development, and organization. The present paper asks what becomes possible when organizational decisions themselves are represented as learnable, testable methods. The question is not whether every intelligent operation must be explicitly represented. It is whether an appropriate combination of explicit and implicit intelligence can improve its own division of labor under controlled conditions.

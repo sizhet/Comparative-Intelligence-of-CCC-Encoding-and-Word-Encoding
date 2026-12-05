@@ -16,6 +16,10 @@ The objective is to make the division of computational responsibilities inspecta
 
 MUST, MUST NOT, SHOULD and MAY express requirements of this candidate profile. Initial implementation assumes a local serial registry, immutable revisions, explicit task scopes and deterministic validation.
 
+![Fig-001-CICWE-Research-Framework-and-Core-Principles.png](../figures/Fig-001-CICWE-Research-Framework-and-Core-Principles.png)
+
+![Fig-004-Sequence-Folding-Function-and-Structural-Transfer.png](../figures/Fig-004-Sequence-Folding-Function-and-Structural-Transfer.png)
+
 ## 2. Architectural invariants
 
 - **Task primacy:** an allocation MUST preserve all mandatory task obligations.
