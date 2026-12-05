@@ -128,7 +128,7 @@ The long-term research direction is a growing hybrid ecology of learned represen
 
 ## 6. Repository contents
 
-The initial research package contains 50 substantive Markdown documents across five collections, plus a planned twelve-figure illustration series and repository-level navigation and release assets.
+The initial research package contains 50 substantive Markdown documents across five collections, plus a twelve-figure illustration series and repository-level navigation and release assets.
 
 ### Core papers (14)
 

@@ -190,7 +190,7 @@ The numbers refer to the identifiers in the corresponding collection. This is a 
 
 ## 9. Release and implementation assets
 
-The following are planned companion assets; their presence is not asserted by this index: `GLOSSARY.md`, `FIGURE-INDEX.md`, `FUTURE-DIRECTIONS.md`, `RELAY-INVITATION.md`, `CHANGELOG.md`, `CITATION.cff`, `zenodo.json`, `LICENSE`, release notes, ResearchGate description and overview PDF, `implementation/README.md`, and `relay/README.md`. A DOI and release URL should be recorded only after assignment.
+The following are companion assets; their presence is not asserted by this index: `GLOSSARY.md`, `FIGURE-INDEX.md`, `FUTURE-DIRECTIONS.md`, `RELAY-INVITATION.md`, `CHANGELOG.md`, `CITATION.cff`, `zenodo.json`, `LICENSE`, release notes, ResearchGate description and overview PDF, `implementation/README.md`, and `relay/README.md`. A DOI and release URL should be recorded only after assignment.
 
 ## 10. Evidence and Relay boundary
 
