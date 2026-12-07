@@ -205,6 +205,16 @@ After reviewing and installing a final PNG, insert it using a relative path. For
 
 From the repository root, omit `../`. Use descriptive alt text and a caption that states the scope of the illustration. Do not insert a draft merely to satisfy a figure count. Avoid embedding all twelve figures in README; use the index and targeted cross-references instead.
 
+### Architecture-First Figure Placement
+
+CICWE adopts an architecture-first illustration convention. Composite conceptual and architectural figures may be placed near the beginning of relevant papers, specifications, and extensions to provide an integrated visual perspective before detailed textual exploration.
+
+The suggested insertion locations in this index identify conceptual associations rather than mandatory physical placement.
+
+Algorithm-specific, experimental, and calculation-oriented illustrations may instead be placed within the corresponding sections when local context improves readability.
+
+Figures remain explanatory and non-normative. The corresponding specifications and explicitly declared research contracts take precedence over simplified visual representations.
+
 ## 5. Release acceptance checklist
 
 - [ ] All twelve canonical filenames match the inventory exactly.
