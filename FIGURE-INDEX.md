@@ -7,7 +7,8 @@ Version: v0.1.0 | Authors: Sizhe Tan & GPT-Obot | License: Apache-2.0
 
 ## 1. Purpose and status
 
-This index defines the canonical figure inventory, intended explanatory content, suggested insertion points and pre-release review criteria. All twelve illustrations have draft status. The filenames designate intended repository destinations under `figures/`; they do not assert that the reviewed final PNGs have been installed. Figures are explanatory research assets, not normative specifications or empirical evidence. Where a diagram conflicts with a specification, resolve the discrepancy before publication.
+This index defines the canonical figure inventory, intended explanatory content, suggested insertion points and pre-release review criteria. 
+All twelve illustrations have been included. 
 
 See [README](README.md), [CONTENTS](CONTENTS.md), and [START-HERE](START-HERE.md).
 

@@ -197,7 +197,7 @@ The initial research package contains 50 substantive Markdown documents across f
 
 ### Illustration series
 
-The twelve figures are intended to accompany the research narrative from framework and shared geometry through native intelligence, co-growth, functional redistribution and hybrid ecology. The initial illustrations are drafts; reconcile terminology, formulas, role boundaries and qualification gates with the papers and specifications before publication. The normative candidate specifications take precedence over simplified visual models.
+The twelve figures are accompanying the research narrative from framework and shared geometry through native intelligence, co-growth, functional redistribution and hybrid ecology. 
 
 ## 7. Bottom-up experiments and evidence boundary
 
@@ -254,7 +254,9 @@ Suggested citation (initial research version):
 
 > Tan, Sizhe & GPT-Obot (2026). *Comparative Intelligence of CCC Encoding and Word Encoding (CICWE): From Shared Euclidean Representations to In-Situ Growing Node, Link, and Functionally Distributed Intelligence*. Version 0.1.0.
 
-A DOI and release URL should be added only after publication and verification. The intended repository license is Apache-2.0; include the canonical LICENSE text in the release package.
+License: Apache-2.0 
+
+A DOI and release URL should be added only after publication and verification. 
 
 ---
 
