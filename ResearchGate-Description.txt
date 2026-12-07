@@ -16,3 +16,7 @@ The initial specification-first research collection comprises 14 papers, 10 spec
 We invite independent researchers and engineers to participate in Collective Learning through reproducible experiments, competitive baselines, counterexamples, localized implementations and research Relay Pieces. Negative results and explicit unresolved questions are valuable contributions. The long-term objective is to investigate how intelligence can learn not only representations and methods, but also its own organization and development.
 
 Keywords: Structural Intelligence; CCC Encoding; Word Encoding; Euclidean Representation; Per-Node Intelligence; Native Link Intelligence; Space Holder First; Functional Redistribution; Bidirectional Distillation; Method Learning; Intelligence Organization Method Learning; Hybrid Intelligence; Collective Learning.
+
+Repository: https://github.com/sizhet/Comparative-Intelligence-of-CCC-Encoding-and-Word-Encoding
+
+DOI: 10.5281/zenodo.24917424
