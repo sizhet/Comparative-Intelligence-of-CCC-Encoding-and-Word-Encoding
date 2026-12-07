@@ -256,7 +256,7 @@ Suggested citation (initial research version):
 
 License: Apache-2.0 
 
-A DOI and release URL should be added only after publication and verification. 
+DOI: 10.5281/zenodo.24917424
 
 ---
 
